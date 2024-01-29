@@ -1,0 +1,1 @@
+![Architecture Image](https://umanitoba-my.sharepoint.com/:i:/g/personal/sevako_myumanitoba_ca/ERdoJtx_4YFKnScsDeadgRYBmupcZRtFbUU_iNSJP1zjpQ?e=kXsQJ1)
