@@ -60,6 +60,7 @@
 *	Decided to include architecture diagram, to be presented by Om, as well as roadmap, to be explained by Simon during presentation
 *	Meshvi also expressed a desire to include design diagrams. 4-7 design diagrams will be included in the presentation and will touch on different user stories
 *	Also decided that if we need more content, include a tour of the git repo (wiki, project etc)
+*	Unsure on final Sprint 1 deliverable, will ask proff tomorrow when we present
 *	Expressed a desire to have a Wiki homepage, that will likely be similar to the project proposal
 *	Om presented the architecture diagram to the group and explained the need for middleware
 *	Om will also setup boilerplate ReactJS app in repo
