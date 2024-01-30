@@ -4,7 +4,7 @@
 
 ***
 
-### January 25, 2024, 6pm CT (Scheduled – Discord)
+### January 25, 2024, 6pm CT (Unscheduled – Discord)
 **TL; DR – Meeting related to the finishing of the Project Proposal document, logistics for future sprints, goals for the customer elicitation meeting and schedule for the remaining sprint.**
 *	Previous conversations on discord outline core features for our app: ClubHUB
 *	Outline core features and had discussion on amalgamating certain features together into one. Originally had 7, but combined login/account features into one heavy core feature.
@@ -25,7 +25,7 @@
 
 ***
 ### January 26, 2024, 3:45pm CT (Scheduled – MS Teams)
-**TL; DR – Customer Elicitation meeting with TA, finalized plans for future sprints, finalized plan and distrusted workload for the rest of Sprint 1**
+**TL; DR – Customer Elicitation meeting with TA, finalized plans for future sprints, finalized plan and distributed workload for the rest of Sprint 1**
 *	Went over project proposal with TA, outlined different sections and asked for feedback. None was provided.
 *	Asked about the use of the architecture diagram, he said we must include it.
 *	Asked about AC and Estimates, said they need to be included.
@@ -44,3 +44,26 @@
 *	Explored MS Teams usage, will have weekly Monday meeting @ 3pm-5pm
 *	Next meeting goal will be reviewing the project presentation, final deliverables and if any work still needs to be completed.
 * Future meetings on MS Teams will be recorded
+
+***
+### January 29, 2024, 4:30pm CT (Weekly Meeting – MS Teams)
+**TL; DR – Reviewed work assigned during last meeting, explored github projects logistics, finalized details for presentation and discussed preparing for development**
+*	Went over work assigned in last meeting, posted on discord in a text section
+	*	Om completed architecture diagram but choose not to work on database diagram, so we instead focus on a front-end centric approach
+	*	Eyal polished the proposal well, and added more details to user stories
+	*	Simon created a rough roadmap of future sprints, formated github project with order and ease of access labels and organizational traits. Based of off priority decided last meeting
+	*	Itay moved the Core Features and User stories to the GitHub Project, and added nearly 50+ developer tasks to breakdown further
+	*	Meshvi worked on presentation, based on proposal
+*	Provided more detail on how GitHub project is organized, (see ClubHUB GitHub Project Breakdown in wiki)
+*	Expressed a need to have a further task breakdown within the project proposal, likely near the roadmap
+*	Meshvi asked what else should be included in the project.
+*	Decided to include architecture diagram, to be presented by Om, as well as roadmap, to be explained by Simon during presentation
+*	Meshvi also expressed a desire to include design diagrams. 4-7 design diagrams will be included in the presentation and will touch on different user stories
+*	Also decided that if we need more content, include a tour of the git repo (wiki, project etc)
+*	Expressed a desire to have a Wiki homepage, that will likely be similar to the project proposal
+*	Om presented the architecture diagram to the group and explained the need for middleware
+*	Om will also setup boilerplate ReactJS app in repo
+*	Decided main presenters will be Simon, Meshvi and Om
+*	Also decided that product design will be iterated on over the sprint, so we favour functionality over aesthetic until final week
+*	Assigned some tasks to group members about final presentation and github
+*	Development will begin later in the week
