@@ -68,3 +68,19 @@
 *	Also decided that product design will be iterated on over the sprint, so we favour functionality over aesthetic until final week
 *	Assigned some tasks to group members about final presentation and github
 *	Development will begin later in the week
+
+***
+### February 05, 2024, 4:30pm CT (Weekly Meeting – MS Teams)
+**TL; DR – Reviewed work needed for sprint 2, discussed CI implementation details, contemplated changing database, outlined work for upcoming week and questions for proff**
+*	Went over CI details as requested in course project outline and in slides
+*	Looked at different ways to do CI, including GitHub actions
+*	Discussed how Docker will play into CD and development process
+*	Discussed inital testing plan, i.e where unit tests and regression tests will go
+*	Need to ask proff on requirements for front-end testing for Sprint 2
+*	Looked at example projects both online and from class provided sources on CI pipelines
+* 	Decided that we need some type of boilerplate to create a CI pipeline before we actually start coding properly
+*	While looking at examples of CI, we found that most apps similar to ours use MongoDB
+*	Need to ask proff if we can change our DB to MongoDB, because it is likely going to be a little easier and hosting is more straightforward; can use mongo atlas
+*	Explored backend structure of past projects, including the positioning of middleware in the stack, and the relationship between routes and a controller
+*	Decided that as developement progresses, we add tests as needed, per deliverarble
+*	By next meeting we should have a working CI pipeline as well as finished the login core feature, to be mostly polished
