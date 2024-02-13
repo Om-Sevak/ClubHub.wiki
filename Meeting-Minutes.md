@@ -84,3 +84,24 @@
 *	Explored backend structure of past projects, including the positioning of middleware in the stack, and the relationship between routes and a controller
 *	Decided that as developement progresses, we add tests as needed, per deliverarble
 *	By next meeting we should have a working CI pipeline as well as finished the login core feature, to be mostly polished
+
+***
+### February 12, 2024, 4:30pm CT (Weekly Meeting – MS Teams)
+**TL; DR – Reviewed work needed for login feature, discussed CI for front end, discussed testing, outlined work for upcoming week and questions for proff**
+*	Om reviewed how to connect front-end to back-end for creating endpoints and such
+*	He also reviewed work needed and completed for the login page
+*	Decided we need a very simple login page for front-end it will be polished in Sprint 3 and is used for simple account adding. Back end will have validation
+*	Looked at Sequence Diagram, assigned that work to Meshvi
+*	Planned out some unit tests for core features login and club page
+*	Looked at and planned example testing document
+*	Discussed encryption for front-end. Will use supplied library to handle encryption
+*	Will store admin to clubs as many to many
+*	Reviewed architecture diagram and required mongoDb translation. Table for Club Posts not included but will be similar to Club Events
+*	Om considered creating all of the models now
+*	Heavy discussion on need for session management. Will likely use ExpressJS session management to handle admin vs. user vs. guest requests. Need to associate session with user on back end
+*	Within ClubMemberships table, the roles column will be moved from User table to there, to enforce many to many relationship described above
+*	Examined how to test MongoDB. Already have integration test, need to develop framework for mock
+*	Discussed what was needed for front end CI
+*	Established that session handling will be done last in Sprint 2 if we have time
+*	Testing plan will bre created lastly in the sprint
+*	Scheduled meeting with TA on Sunday Feb 18 @ 3pm.
