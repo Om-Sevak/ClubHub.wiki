@@ -4,28 +4,93 @@
 
 ***
 
-### January 25, 2024, 6pm CT (Unscheduled – Discord)
-**TL; DR – Meeting related to the finishing of the Project Proposal document, logistics for future sprints, goals for the customer elicitation meeting and schedule for the remaining sprint.**
-*	Previous conversations on discord outline core features for our app: ClubHUB
-*	Outline core features and had discussion on amalgamating certain features together into one. Originally had 7, but combined login/account features into one heavy core feature.
-*	Provided more detail on core features with a little blurb for each.
-*	Decided to outline some slightly more detail for tech stack.
-*	Began brainstorming on vision statement. Group members provided feedback on past projects about vision statements.
-*	Iterated over the vision statement, applying some details to the Overview instead.
-*	Outlined key objectives and discussed possible success criteria.
-*	Began writing user stories, little discussion as to content, though we anticipate feedback during customer elicitation phase.
-*	Discovered a possible need for a block diagram and a need for issue breakdown. Considered emailing the proff on inconsistency between rubric and assignment document. Instead, we will choose to talk to TA in our meeting on January 26th.
-*	Looked at examples of similar implementations across the web, including UMSU’s club finder, looked at things that worked, did not work and what is similar with our expectations.
-*	Finished up main content of project proposal, pending polishing and addition of more user stories.
-*	Discussed logistics of the project, including our decision to use GitHub issue/projects to manage development.
-*	Meshvi elected to work on the presentation on January 30th. May need consultation with other members.
-*	Scheduled meeting with group members after customer elicitation meeting. Meshvi not attending.
-*	Scheduled weekly meetings with group members on Mondays at 3pm for the rest of the sprint, with the anticipation that unscheduled meetings will occur as needed.
-*	Next meeting’s goal is to schedule TODOs needed for the rest of sprint one.
+### February 19, 2024, 4:30pm-6:30pm CT (Weekly Meeting – MS Teams)
+*Attendance: Simon, Eyal, Itay, Meshvi, Om*
+
+**TL; DR – Reviewed continued work needed for core features in sprint 2, assigned work to specific individuals and refined back-log as needed**
+*	Discussed reformating of user-interaction structure: a user will land on the homepage as a guest automatically, and have the option to sign in (bringing them to the login screen) in the top header
+*	Discussed last weeks meeting, as due date was extended so much was extendable to this week
+*	Reviewed general front-end structure for club pages and events
+*	Refined back log, removing uneeded or completed tasks
+*	Assigned specific app features to certain individuals, as outlined in the general meetings notes on discord
+*	Explored the use of Azure for our deployement system. Om toured the interfaces and added all members as contributers
+*	Azure system has Static Web App (front-end) and Web App (back-end) under the ClubHUB resource group
+*	Reviewed testing requirements for back end
+*	Planned CI and app review meeting with TA on March 3rd
+*	Will have more meetings as Sprint 2 due date approachs
+*	Note: Group members will be out of province for the next week (Meshvi and Om) and will have limited technical ability during that time
 
 ***
-### January 26, 2024, 3:45pm CT (Scheduled – MS Teams)
-**TL; DR – Customer Elicitation meeting with TA, finalized plans for future sprints, finalized plan and distributed workload for the rest of Sprint 1**
+### February 12, 2024, 4:30pm-6:30pm CT (Weekly Meeting – MS Teams)
+*Attendance: Simon, Eyal, Itay, Meshvi, Om*
+
+**TL; DR – Reviewed work needed for login feature, discussed CI for front end, discussed testing, outlined work for upcoming week and questions for proff**
+*	Om reviewed how to connect front-end to back-end for creating endpoints and such
+*	He also reviewed work needed and completed for the login page
+*	Decided we need a very simple login page for front-end it will be polished in Sprint 3 and is used for simple account adding. Back end will have validation
+*	Looked at Sequence Diagram, assigned that work to Meshvi
+*	Planned out some unit tests for core features login and club page
+*	Looked at and planned example testing document
+*	Discussed encryption for front-end. Will use supplied library to handle encryption
+*	Will store admin to clubs as many to many
+*	Reviewed architecture diagram and required mongoDb translation. Table for Club Posts not included but will be similar to Club Events
+*	Om considered creating all of the models now
+*	Heavy discussion on need for session management. Will likely use ExpressJS session management to handle admin vs. user vs. guest requests. Need to associate session with user on back end
+*	Within ClubMemberships table, the roles column will be moved from User table to there, to enforce many to many relationship described above
+*	Examined how to test MongoDB. Already have integration test, need to develop framework for mock
+*	Discussed what was needed for front end CI
+*	Established that session handling will be done last in Sprint 2 if we have time
+*	Testing plan will bre created lastly in the sprint
+*	Scheduled meeting with TA on Sunday Feb 18 @ 3pm.
+
+***
+### February 05, 2024, 4:30pm-6:30pm CT (Weekly Meeting – MS Teams)
+*Attendance: Simon, Eyal, Itay, Meshvi, Om*
+
+**TL; DR – Reviewed work needed for sprint 2, discussed CI implementation details, contemplated changing database, outlined work for upcoming week and questions for proff**
+*	Went over CI details as requested in course project outline and in slides
+*	Looked at different ways to do CI, including GitHub actions
+*	Discussed how Docker will play into CD and development process
+*	Discussed inital testing plan, i.e where unit tests and regression tests will go
+*	Need to ask proff on requirements for front-end testing for Sprint 2
+*	Looked at example projects both online and from class provided sources on CI pipelines
+* 	Decided that we need some type of boilerplate to create a CI pipeline before we actually start coding properly
+*	While looking at examples of CI, we found that most apps similar to ours use MongoDB
+*	Need to ask proff if we can change our DB to MongoDB, because it is likely going to be a little easier and hosting is more straightforward; can use mongo atlas
+*	Explored backend structure of past projects, including the positioning of middleware in the stack, and the relationship between routes and a controller
+*	Decided that as developement progresses, we add tests as needed, per deliverarble
+*	By next meeting we should have a working CI pipeline as well as finished the login core feature, to be mostly polished
+
+***
+### January 29, 2024, 4:30pm-6:30pm (Weekly Meeting – MS Teams)
+*Attendance: Simon, Eyal, Itay, Meshvi, Om*
+
+**TL; DR – Reviewed work assigned during last meeting, explored github projects logistics, finalized details for presentation and discussed preparing for development**
+*	Went over work assigned in last meeting, posted on discord in a text section
+	*	Om completed architecture diagram but choose not to work on database diagram, so we instead focus on a front-end centric approach
+	*	Eyal polished the proposal well, and added more details to user stories
+	*	Simon created a rough roadmap of future sprints, formated github project with order and ease of access labels and organizational traits. Based of off priority decided last meeting
+	*	Itay moved the Core Features and User stories to the GitHub Project, and added nearly 50+ developer tasks to breakdown further
+	*	Meshvi worked on presentation, based on proposal
+*	Provided more detail on how GitHub project is organized, (see ClubHUB GitHub Project Breakdown in wiki)
+*	Expressed a need to have a further task breakdown within the project proposal, likely near the roadmap
+*	Meshvi asked what else should be included in the project.
+*	Decided to include architecture diagram, to be presented by Om, as well as roadmap, to be explained by Simon during presentation
+*	Meshvi also expressed a desire to include design diagrams. 4-7 design diagrams will be included in the presentation and will touch on different user stories
+*	Also decided that if we need more content, include a tour of the git repo (wiki, project etc)
+*	Expressed a desire to have a Wiki homepage, that will likely be similar to the project proposal
+*	Om presented the architecture diagram to the group and explained the need for middleware
+*	Om will also setup boilerplate ReactJS app in repo
+*	Decided main presenters will be Simon, Meshvi and Om
+*	Also decided that product design will be iterated on over the sprint, so we favour functionality over aesthetic until final week
+*	Assigned some tasks to group members about final presentation and github
+*	Development will begin later in the week
+
+***
+### January 26, 2024, 3:45pm-5:00pm CT (Scheduled – MS Teams)
+*Attendance: Simon, Eyal, Itay, Om*
+
+**TL; DR – Customer Elicitation meeting with TA, finalized plans for future sprints, finalized plan and distrusted workload for the rest of Sprint 1**
 *	Went over project proposal with TA, outlined different sections and asked for feedback. None was provided.
 *	Asked about the use of the architecture diagram, he said we must include it.
 *	Asked about AC and Estimates, said they need to be included.
@@ -46,62 +111,23 @@
 * Future meetings on MS Teams will be recorded
 
 ***
-### January 29, 2024, 4:30pm CT (Weekly Meeting – MS Teams)
-**TL; DR – Reviewed work assigned during last meeting, explored github projects logistics, finalized details for presentation and discussed preparing for development**
-*	Went over work assigned in last meeting, posted on discord in a text section
-	*	Om completed architecture diagram but choose not to work on database diagram, so we instead focus on a front-end centric approach
-	*	Eyal polished the proposal well, and added more details to user stories
-	*	Simon created a rough roadmap of future sprints, formated github project with order and ease of access labels and organizational traits. Based of off priority decided last meeting
-	*	Itay moved the Core Features and User stories to the GitHub Project, and added nearly 50+ developer tasks to breakdown further
-	*	Meshvi worked on presentation, based on proposal
-*	Provided more detail on how GitHub project is organized, (see ClubHUB GitHub Project Breakdown in wiki)
-*	Expressed a need to have a further task breakdown within the project proposal, likely near the roadmap
-*	Meshvi asked what else should be included in the project.
-*	Decided to include architecture diagram, to be presented by Om, as well as roadmap, to be explained by Simon during presentation
-*	Meshvi also expressed a desire to include design diagrams. 4-7 design diagrams will be included in the presentation and will touch on different user stories
-*	Also decided that if we need more content, include a tour of the git repo (wiki, project etc)
-*	Unsure on final Sprint 1 deliverable, will ask proff tomorrow when we present
-*	Expressed a desire to have a Wiki homepage, that will likely be similar to the project proposal
-*	Om presented the architecture diagram to the group and explained the need for middleware
-*	Om will also setup boilerplate ReactJS app in repo
-*	Decided main presenters will be Simon, Meshvi and Om
-*	Also decided that product design will be iterated on over the sprint, so we favour functionality over aesthetic until final week
-*	Assigned some tasks to group members about final presentation and github
-*	Development will begin later in the week
+### January 25, 2024, 6:00pm-7:30pm CT (Scheduled – Discord)
+*Attendance: Simon, Eyal, Itay, Meshvi, Om*
 
-***
-### February 05, 2024, 4:30pm CT (Weekly Meeting – MS Teams)
-**TL; DR – Reviewed work needed for sprint 2, discussed CI implementation details, contemplated changing database, outlined work for upcoming week and questions for proff**
-*	Went over CI details as requested in course project outline and in slides
-*	Looked at different ways to do CI, including GitHub actions
-*	Discussed how Docker will play into CD and development process
-*	Discussed inital testing plan, i.e where unit tests and regression tests will go
-*	Need to ask proff on requirements for front-end testing for Sprint 2
-*	Looked at example projects both online and from class provided sources on CI pipelines
-* 	Decided that we need some type of boilerplate to create a CI pipeline before we actually start coding properly
-*	While looking at examples of CI, we found that most apps similar to ours use MongoDB
-*	Need to ask proff if we can change our DB to MongoDB, because it is likely going to be a little easier and hosting is more straightforward; can use mongo atlas
-*	Explored backend structure of past projects, including the positioning of middleware in the stack, and the relationship between routes and a controller
-*	Decided that as developement progresses, we add tests as needed, per deliverarble
-*	By next meeting we should have a working CI pipeline as well as finished the login core feature, to be mostly polished
-
-***
-### February 12, 2024, 4:30pm CT (Weekly Meeting – MS Teams)
-**TL; DR – Reviewed work needed for login feature, discussed CI for front end, discussed testing, outlined work for upcoming week and questions for proff**
-*	Om reviewed how to connect front-end to back-end for creating endpoints and such
-*	He also reviewed work needed and completed for the login page
-*	Decided we need a very simple login page for front-end it will be polished in Sprint 3 and is used for simple account adding. Back end will have validation
-*	Looked at Sequence Diagram, assigned that work to Meshvi
-*	Planned out some unit tests for core features login and club page
-*	Looked at and planned example testing document
-*	Discussed encryption for front-end. Will use supplied library to handle encryption
-*	Will store admin to clubs as many to many
-*	Reviewed architecture diagram and required mongoDb translation. Table for Club Posts not included but will be similar to Club Events
-*	Om considered creating all of the models now
-*	Heavy discussion on need for session management. Will likely use ExpressJS session management to handle admin vs. user vs. guest requests. Need to associate session with user on back end
-*	Within ClubMemberships table, the roles column will be moved from User table to there, to enforce many to many relationship described above
-*	Examined how to test MongoDB. Already have integration test, need to develop framework for mock
-*	Discussed what was needed for front end CI
-*	Established that session handling will be done last in Sprint 2 if we have time
-*	Testing plan will bre created lastly in the sprint
-*	Scheduled meeting with TA on Sunday Feb 18 @ 3pm.
+**TL; DR – Meeting related to the finishing of the Project Proposal document, logistics for future sprints, goals for the customer elicitation meeting and schedule for the remaining sprint.**
+*	Previous conversations on discord outline core features for our app: ClubHUB
+*	Outline core features and had discussion on amalgamating certain features together into one. Originally had 7, but combined login/account features into one heavy core feature.
+*	Provided more detail on core features with a little blurb for each.
+*	Decided to outline some slightly more detail for tech stack.
+*	Began brainstorming on vision statement. Group members provided feedback on past projects about vision statements.
+*	Iterated over the vision statement, applying some details to the Overview instead.
+*	Outlined key objectives and discussed possible success criteria.
+*	Began writing user stories, little discussion as to content, though we anticipate feedback during customer elicitation phase.
+*	Discovered a possible need for a block diagram and a need for issue breakdown. Considered emailing the proff on inconsistency between rubric and assignment document. Instead, we will choose to talk to TA in our meeting on January 26th.
+*	Looked at examples of similar implementations across the web, including UMSU’s club finder, looked at things that worked, did not work and what is similar with our expectations.
+*	Finished up main content of project proposal, pending polishing and addition of more user stories.
+*	Discussed logistics of the project, including our decision to use GitHub issue/projects to manage development.
+*	Meshvi elected to work on the presentation on January 30th. May need consultation with other members.
+*	Scheduled meeting with group members after customer elicitation meeting. Meshvi not attending.
+*	Scheduled weekly meetings with group members on Mondays at 3pm for the rest of the sprint, with the anticipation that unscheduled meetings will occur as needed.
+*	Next meeting’s goal is to schedule TODOs needed for the rest of sprint one.
