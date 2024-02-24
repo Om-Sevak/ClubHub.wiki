@@ -4,6 +4,18 @@
 
 ***
 
+### February 23, 2024, 4:30pm-5:00pm CT (Scheduled Meeting – Discord)
+*Attendance: Simon, Eyal, Itay, Meshvi*
+
+**TL; DR – Reviewed continued work done for core features in sprint 2, assigned continued work to specific individuals**
+*	Discussed Meshvi's work on sequence diagrams
+*	Meshvi showed work on club page
+*	Itay and Eyal showed off work completed on Events and Club Page work
+*	Discussed implementation of event page and how events will be shown on club page
+*	Simon discussed challenges with session authentication
+*	Planned commit schedule, as lots of tasks are currently overlapping
+
+***
 ### February 19, 2024, 4:30pm-6:30pm CT (Weekly Meeting – MS Teams)
 *Attendance: Simon, Eyal, Itay, Meshvi, Om*
 
