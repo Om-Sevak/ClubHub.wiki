@@ -6,7 +6,7 @@ _Change Log_
 | 1   | 27/02/2024 | Eyal Zingerman | Initial draft |
 |     |     |     |     |
 
-## **Introduction**
+# **Introduction**
 
 The goal of ClubHub is to be a platform for University of Manitoba students to create, join, and participate in student clubs. This document describes the testing process for ClubHub.
 
@@ -20,7 +20,7 @@ There are currently 2 features that are being are being tested. The first is the
 
 There are 3 features that are not being tested. The features are concurrency validation, finding clubs based off interests, and having a home feed. Concurrency validation is making sure that only one admin per club can make changes at a time, and that changes do not bring errors to users in real time. Finding clubs based off interests is the functionality of a user being recommended clubs based on their input interests. Having a home feed will consist of posts and events of clubs that are you are part off, or other recommended clubs.
 
-# **Roles and Responsibilities**
+## **Roles and Responsibilities**
 
 Our team did not have specific roles that restricted them to specific tasks. Every team member is classified as a Full-Stack Developer, as everyone was involved in every part of the process, UI, Backend, database, and DevOps.
 
@@ -34,23 +34,23 @@ Our team did not have specific roles that restricted them to specific tasks. Eve
 
 # **Test Methodology**
 
-# **Test Levels**
+## **Test Levels**
 
 Our project currently has unit test for the backend, and manual UI testing. Testing will expand as development continues.
 
-# **Test Completeness**
+## **Test Completeness**
 
 We will consider our tests complete when we get 100% test coverage, and all tests are executed and pass, and if all open bugs are fixed or will be fixed in the next sprint.
 
 # **Resource & Environment Needs**
 
-# **Testing Tools**
+## **Testing Tools**
 
 - GitHub actions
 - Mongo Supertest
 - Jest
 
-# **Test Environment**
+## **Test Environment**
 
 Hardware requirements:
 
