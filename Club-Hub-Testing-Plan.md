@@ -6,7 +6,7 @@ _Change Log_
 | 1   | 27/02/2024 | Eyal Zingerman | Initial draft |
 |     |     |     |     |
 
-# **Introduction**
+#$ **Introduction**
 
 The goal of ClubHub is to be a platform for University of Manitoba students to create, join, and participate in student clubs. This document describes the testing process for ClubHub.
 
