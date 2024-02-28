@@ -4,6 +4,23 @@
 
 ***
 
+### February 26, 2024, 4:30pm-6:00pm CT (Weekly Meeting – MS Teams)
+*Attendance: Simon, Eyal, Itay, Om*
+
+**TL; DR – Reviewed continued work done for core features in sprint 2, assigned continued work to specific individuals, pair programming and planned release for Sprint 2**
+*	Each attending member went over what they had completed since last meeting
+	*	Om reviewed his work on image uploading, and how it will work for deployement
+	*	Eyal reviewed work on event creation and manegement
+	*	Itay reviewed work on admin related functions
+	*	Simon reviewed work on session management and header/search
+*	Discussed the use of blob storage for image upload, and back-end vs. front-end image upload benefits and cons
+*	Disucssed a need for a mass reformatting of CSS-project wide. Created an issue for next sprint
+*	Briefly reviewed work needed for text deliverables
+*	Assigned work to each attending member, see github club project (also meetings notes stored on discord)
+*	Looked at code for testing endpoints that contained session info. Debugged code to get it working to allow for testing of all back-end methods
+*	Planned what features will be commited and when, as well as what release will look like when due (who will be submitting what and when will servers be up)
+
+***
 ### February 23, 2024, 4:30pm-5:00pm CT (Scheduled Meeting – Discord)
 *Attendance: Simon, Eyal, Itay, Meshvi*
 
