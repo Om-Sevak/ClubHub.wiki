@@ -21,7 +21,7 @@
 *	Planned what features will be commited and when, as well as what release will look like when due (who will be submitting what and when will servers be up)
 
 ***
-### February 23, 2024, 4:30pm-5:00pm CT (Scheduled Meeting – Discord)
+### February 23, 2024, 4:30pm-5:00pm CT (Scheduled – Discord)
 *Attendance: Simon, Eyal, Itay, Meshvi*
 
 **TL; DR – Reviewed continued work done for core features in sprint 2, assigned continued work to specific individuals**
