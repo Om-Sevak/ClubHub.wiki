@@ -3,7 +3,65 @@
 ## Project: ClubHUB
 
 ***
+	
+### March 6, 2024, 4:30pm-6:00pm CT (Scheduled Meeting – Discord)
+*Attendance: Simon, Eyal, Itay, Meshvi, Om*
 
+**TL; DR – Poished presentation, practiced presentation, reviewed image uploading**
+*	Reviewed presentation created by Meshvi
+*	Edited slides to be more concise and have more visuals
+*	Added some visual queues to some slides
+*	Did a practice run through of the slides, resulting in a time of 13:45 (MM:SS)
+*	Cut back on a few slides that were either redundant or not applicable to a technical seminar
+*	Meshvi may edit the slides further before our presentation tomorrow
+*	Discussed evaluation of the presentations
+*	Reviewed some of the content in other groups presentations yesterday
+*	Reviewed a PR by Om to add image uploading to the app
+	*	Simon provided some feedback on logging, and had some questions on implementation design, but ultimately approved the PR
+*	Eyal went over the confirmation/cancel toast with Om, and they thought of some ways to modify it to just be an aknowledgement toast
+*	Went over some of the new work added to the GitHub project, namely dev tasks related to TA feedback from our meeting with them
+
+***	
+### March 4, 2024, 4:30pm-6:00pm CT (Weekly Meeting – MS Teams)
+*Attendance: Simon, Eyal, Itay, Meshvi, Om*
+
+**TL; DR – Intial draft of presentation, back-end handling of interests for user, reviewed TA feedback**
+*	Meshvi showed points for google doc for presentation, everyone will cover their topic, and for each topic we do how, what, why
+*	Assigned people to specific presentation topics:
+	*	Meshvi, Eyal (MERN stack)
+	*	Om (Images + azure)
+	*	Simon (Session management)
+	*	Itay (Docker)
+*	Discussed how interests will be stored in the back-end. Two main arguments were related to wether we should have tables and relationships related to interests in the back-end or store them as attributes for clubs/users
+*	Decided via vote to have a relationship (including tables and objectId references) for storing interests
+*	Decided on a minimum required number of interests for users and clubs to be 5
+*	Discussed feedback from the TA meeting on March 3rd:
+	*	Registration: We need to show modal/toast on success, acknowledge, redirect to login
+	*	Successfuly login: Show name in top right corner, change icon to typical signout, similar to Amazon
+	*	We elect not to have profile editing due to time constraints
+	*	Header should be modified to pass in prop (logged in status)
+	*	Logout: Ask user with dialog box for logout and display succes message and redirect to homepage 
+*	We will meet Wednesday, March 6th to polish presentation and finish our intial document draft of the presentation by March 5th at 11:59pm
+*	Eyal discussed implementation of popups
+*	Simon discussed implemnetation of card components for clubs,events and posts
+*	Meshvi discussed the format of club page, namely the inclusion of the cards
+
+***	
+### March 1, 2024, 4:30pm-6:00pm CT (Scheduled Meeting – Discord)
+*Attendance: Simon, Eyal, Itay, Meshvi, Om*
+
+**TL; DR – Backlog refinement from Sprint 2, assign work for Sprint 3, plan for tech seminar**
+*	Reviewed changes needed for CSS styling across multiple pages, such as color gradient and layout styling
+*	Removed club management from Sprint 3, citing time and abiltiy concerns
+*	Discussed the upcoming presentation on the 7th. Outlined potential topics as MERN, Mongo, Session, Images and Azure with approx 2 minutes per topic
+*	Reviewed page design for Homepage, Events/Clubs page and Find a Club
+*	Iterated on designs for pages needed in Sprint 3
+*	Reviewed needs for API for Sprint 3 features
+*	Modified Simon's orginal API designs after iteration as a group
+*	Worked on what our AC will look like for Sprint 3
+*	Assigned work based on features for Sprint 3. Assigned work can be found in our discord channel
+
+***
 ### February 26, 2024, 4:30pm-6:00pm CT (Weekly Meeting – MS Teams)
 *Attendance: Simon, Eyal, Itay, Om*
 
