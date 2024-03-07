@@ -1,1 +1,1 @@
-![Architecture Design](https://github.com/Om-Sevak/ClubHub/assets/76076087/83c85f95-67d0-47d0-afca-afd09273f99c)
+![image](https://github.com/Om-Sevak/ClubHub/assets/92826809/eb8d9697-1d33-40c3-ac68-2b2a8ababbac)
