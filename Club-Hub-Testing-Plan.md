@@ -37,7 +37,7 @@ Our team did not have specific roles that restricted them to specific tasks. Eve
 
 ## **Test Levels**
 
-Our project currently has unit test for the backend with expansive test coverage (~70 Tests), and manual UI testing. We also have a suite of integration tests that test our seam between our back-end and our database. Lastly we have an acceptance testing document that we perform the actions for after every major merge. As always testing will expand as development continues.
+Our project currently has unit test for the backend with expansive test coverage (~80 Tests), and manual UI testing. We also have a suite of integration tests that test our seam between our back-end and our database. Lastly we have an acceptance testing document that we perform the actions for after every major merge. As always testing will expand as development continues.
 
 ## **Test Completeness**
 
