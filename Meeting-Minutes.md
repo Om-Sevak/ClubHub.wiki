@@ -4,6 +4,22 @@
 
 ***
 
+### April 1, 2024, 4:30pm-5:45pm CT (Weekly Meeting – MS Teams)
+*Attendance: Simon, Eyal, Meshvi, Om*
+
+**TL; DR – Reviewed work needed for Sprint 4, including final deliverables. Came up with convention for header commets on files and API endpoints**
+*	Went over all 5 final deliverables, highlighting their progress (done, not started or in progress)
+*	Decided that the Project Release Doc will be completed closer to the due date of Sprint 4
+*	Came up with convention for File headers. This will be found on Project Convention Doc on the wiki
+*	Came up with convention for API endpoints. This will be found on Project Convention Doc on the wiki
+*	Reviewed Github Project and aimed to have some things completed for Friday: namely back/cancel button consistency, bug fixes, routing changes, background changes
+*	Developers are expected to begin adding comments to pages they are familiar with
+*	For the Back/Cancel button changes, need to make it consistent across pages and needs to be added to Edit Club, Create Club, Edit Post
+*	The reason for adding this, is for requests that are invalid due to concurrency can be cancelled (save button will be greyed out and user will be forced back on bad concurrency request)
+*	Load testing and Security scanning will be done by end of sprint 4 (likely over the weekend)
+*	Will have a meeting on Friday to finalize Sprint 4. Most developement should be near completion by Friday (Load Testing, Security Scanning, Release Doc are not considered development)
+
+***
 ### March 27, 2024, 4:30pm-10:00pm CT (Scheduled Meeting – MS Teams)
 *Attendance: Simon, Eyal, Itay, Meshvi, Om*
 
