@@ -3,7 +3,85 @@
 ## Project: ClubHUB
 
 ***
-	
+
+### March 27, 2024, 4:30pm-10:00pm CT (Scheduled Meeting – MS Teams)
+*Attendance: Simon, Eyal, Itay, Meshvi, Om*
+
+**TL; DR – Iterated over presentation slides, practices presentation, bug fixes**
+*	Went over presentation slides, adding and removing stuff as a group
+*	Did an intial practice which ended up being quite long. We cut down a few parts, namely the remarks section, the elvator pitch and removed a development question
+*	Spent a lot of time on the remarks section, difficult to fine the "right words"
+*	Another practice was done, with a much better time. Slides need a bit more refining, but that will be done tomorrow before the presentation
+*	Worked on some bugs that needed to be worked on. Namely the events page wasn't formatted correctly, and long club names interacted poorly on all cards (clubs, posts, events)
+*	Looked at various solutions for the name clipping problem. Will require more work in the future
+
+***
+### March 25, 2024, 4:30pm-6:00pm CT (Weekly Meeting – MS Teams)
+*Attendance: Simon, Eyal, Itay, Meshvi, Om*
+
+**TL; DR – Reviewed need for variable naming structure, planned the presentation for Thursday**
+*	Simon suggested a variable naming convention. Most code already followed this convention, but "writing it stone" would add clarity. Other group members vetoed the suggestion, citing that it would likely be more work than needed
+*	Final presentation is scheduled for Thursday of this week. Meshvi takes the lead on design the presentation as well as being lead presenter
+*	Discussed titles for each group member (spent way too much time on this)
+	*	Meshvi: MERN Maestro, worked on club page and acceptance testing, presentations
+	*	Itay: DD (Docker Dude), worked on Docker, integration testing, clubs/posts/interests api
+	*	Eyal: Full Stack Ninja, worked on Events, front and back-end, club page
+	*	Simon: CSS Wizard, worked on homepage, back end for interests, header, session stuff
+	*	Om: Azure Astronaut,  worked on Azure, image uploading, auth and find a club
+*	For the demo we need to review:
+	*	Home Page
+	*	Club Page
+	*	Logging in/registration
+	*	Find a club
+	*	Create club
+	*	Posts
+	*	Clubs/Events	
+	*	Admin vs. guest vs. user on club page
+*	Planned a need for live data: this would involve clearing the database, then every person will add 10 clubs, and 10 events and 10 posts across those 10 clubs
+*	Reviewed the developement discussion section. Decided to explore the following questions:
+	*	Design Iteration? (Meshvi)
+	*	What went right? (Meshvi)
+	*	What was challenging? (Simon)
+	*	What would we do if we started over? (Eyal)
+	*	What took the most time? (Om)
+	*	What took the least amount of time? (Itay)
+*	We will add info to communal presentation document which will act as a semi script
+*	Will meed on Wednesday, by then data should be added and slides created. Meshvi will record the demo after that meeting
+*	Simon will create a formatting document
+*	Drugs are bad
+
+***
+### March 18, 2024, 4:30pm-5:30pm CT (Weekly Meeting – MS Teams)
+*Attendance: Simon, Eyal, Itay*
+
+**TL; DR – Planned Sprint 4. review needs for the sprint as well as bugs that have been found. Reviewed needs for concurrency feature**
+*	Planned 6 things to do for Sprint 4: Fix Bugs (everyone), Concurrency for editing (Simon), Load testing (Itay), Security Scanning (not assigned), Refactoring (everyone), presentation (probably Meshvi)
+*	For concurrency, it only really matters for the club edit pages. We plan to implement some sort of timeout feature where you select the edit and the server locks the edit and waits for a specific period of time
+*	Another idea is to pass a hashed timestamp to the user, which is then returned to the server upon edit request. Using optimal locking, we only edit records that the timestamp match to
+*	Established need for coding conventions: Naming for API, CSS naming conventions, Page vs. Components, Function Naming, Comments, Header comment on all .js/.jsx files, API endpoint header comment as well as file structure naming convention
+*	Reviewed some refactoring ideas
+*	Reviewed some bugs that need to be resolved, namely related to z-index, toasts, docker and padding. Some new features may need to be implemented for ease of design
+*	Simon suggested posters be opened in a new tab instead of current one, allowing user to not lose current navigational progress
+
+***
+### March 11, 2024, 4:30pm-6:00pm CT (Weekly Meeting – MS Teams)
+*Attendance: Simon, Eyal, Itay, Meshvi, Om*
+
+**TL; DR – Debugging, worked on Git, design changes for posters and planned TODO for the remaining of the Sprint as well as planned Acceptance tests**
+*	Debugging some formatting of card components
+*	Debugged problematic URL in Azure
+*	Helped Meshvi with problems in divergent branches. Done by scapping and replacing stale branches. Changes saved locally in stack and commits cherry picked
+*	Reviewed work needed for dynamic screen management
+*	Came up with new design for posts: A poster button now exits on the posts and will link to a poster image. Om came up with this excellent design decision
+*	Came up with a TODO list for tomorrows sprint 3 due date:
+	*	Simon will continue work on Homepage and Unit tests
+	*	Om will work on bugs, the editig icon and Find a Club page and Clubs pages
+	*	Meshvi will work on Club page and Acceptance testing
+	*	Itay will work on Posts and integration tests
+	*	Eyal will work on Events and Club Page
+*	Acceptance tests will be sorted by core feature, then user story. Will use pictures and manually be done on doc
+
+***	
 ### March 6, 2024, 4:30pm-6:00pm CT (Scheduled Meeting – Discord)
 *Attendance: Simon, Eyal, Itay, Meshvi, Om*
 
