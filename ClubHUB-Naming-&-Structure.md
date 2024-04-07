@@ -54,6 +54,7 @@
 
 ##	Database Structure
 
+![image](https://github.com/Om-Sevak/ClubHub/assets/92826809/d0fb1cd6-6e6f-43ca-b3e2-b3358f9f8ba4)
 
 ##	Naming Conventions
 
