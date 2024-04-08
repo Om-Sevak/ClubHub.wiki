@@ -95,7 +95,7 @@
 *	Comments should be descriptive where needed. We favour pre-commenting groups of code instead of inline commenting multiple lines, unless it really is not clear what is happening. Back-end has far more commenting, given there is far more logic involved. No commenting is expected withing HTML strings, but can be found in some front-end sections/functions do have some explanation.
 *	Additionally there are expected comment headers:
 
-	1.	***For All Files:*** 
+	1.	***For `.js` and `.jsx` Files:*** 
 	```
 	/*********************************************************************************
 		FileName:
