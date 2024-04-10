@@ -4,6 +4,25 @@
 
 ***
 
+### April 8, 2024, 4:30pm-6:00pm CT (Weekly Meeting – MS Teams)
+*Attendance: Simon, Eyal, Meshvi, Om*
+
+**TL; DR – Reviewed work needed completed for Sprint 4, including final deliverables. Came up with TODO and prioritized certain things.**
+*	Went over all 5 final deliverables, highlighting their progress
+*	Created TODO and assigned work to people:
+	*	Security Testing/Commenting (Meshvi)
+	*	Load Testing/Docker Fix (Itay)
+	*	Fix Major Bugs/Side tasks (Om)
+	*	Event/Posts Unit Tests (Eyal)
+	*	Document, signficant refactoring (Simon)
+*	Everyone will refactor and comment everywhere
+*	First thing in individual list is the priority
+*	Final Release Plan will be worked on tomorrow prior to due date given everything should be done by then
+*	Went over Github projects tasks to elaborate on TODO and incase anyone needed filler work
+*	Decided against concurrency validation that is apparent on the front-end. Too much work for a very specific edge case.
+*	Last meeting!
+
+***
 ### April 1, 2024, 4:30pm-5:45pm CT (Weekly Meeting – MS Teams)
 *Attendance: Simon, Eyal, Meshvi, Om*
 
