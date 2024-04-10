@@ -40,6 +40,9 @@
 ####	`\controllers`
 *	Folder contains controllers that interface with the database, request and response made by the client. Controllers are added losely based off of Data Models, but may be more specified depending on reuse context and needs. These are considered the bread and butter of the server ***This folder should only contain `.js` files that are used as controllers.***
 
+####	`\error`
+*	Folder contains contains files related to error handling on the back end, abstracting response formating based of of HttpCode. ***This folder should only contain `.js` files that are related to error handling.***
+
 ####	`\models`
 *	Folder contains MongoDB models that the controllers interface with. See below. ***This folder should only contain `.js` files that are used as models in the back-end.***
 
