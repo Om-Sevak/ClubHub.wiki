@@ -274,3 +274,8 @@ There is an issue here because, NoSQL injections occur when an application retri
 
 ![image](https://github.com/Om-Sevak/ClubHub/assets/92826809/edf5bff3-ce83-421b-9172-0a7a94bea8b4)
 
+[**authAPI.test.js**]: https://github.com/Om-Sevak/ClubHub/blob/main/server/test/unit/authAPI.test.js "authAPI.test.js"
+[**clubAPI.test.js**]: https://github.com/Om-Sevak/ClubHub/blob/main/server/test/unit/clubAPI.test.js "clubAPI.test.js"
+[**clubroleAPI.test.js**]: https://github.com/Om-Sevak/ClubHub/blob/main/server/test/unit/clubroleAPI.test.js "clubroleAPI.test.js"
+
+
