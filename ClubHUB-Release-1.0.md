@@ -4,7 +4,7 @@
 | :- | :- | :- |
 |<p>Simon</p>|[swermie1](https://github.com/swermie1)|Project Lead. Led meetings, planned sprints, and prepared wiki documentation. Handled work for Homepage core feature.|
 |<p>Om</p>|[Om Sevak](https://github.com/Om-Sevak)|Infrastructure Specialist. Managed repos and web-based architecture. Handled work for Authentication core feature.|
-|<p>Eyal</p>[EyalZingerman](https://github.com/Eyal-Zin)|Full Stack Technician. Worked on developing MERN stack and related tests. Handled work for Events and Posts core feature.|
+|<p>Eyal</p>|[EyalZingerman](https://github.com/Eyal-Zin)|Full Stack Technician. Worked on developing MERN stack and related tests. Handled work for Events and Posts core feature.|
 |<p>Meshvi</p>|[meshvii](https://github.com/meshvii) |Business manager. Created presentations and documents. Handled work for Club page core feature.|
 |<p>Itay</p>|[nudeli](https://github.com/nudeli)|DevOps Engineer. Worked on GitHub actions and docker workflows. Handled work for setting up databases and DevOps routines.|
 
