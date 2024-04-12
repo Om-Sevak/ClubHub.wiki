@@ -2,11 +2,11 @@
 
 | Name | GitHub Id | Desc |
 | :- | :- | :- |
-|<p>Simon Wermie </p><p><wermies@myumanitoba.ca> </p>|[swermie1](https://github.com/swermie1)|Project Lead. Led meetings, planned sprints, and prepared wiki documentation. Handled work for Homepage core feature.|
-|<p>Om Sevak </p><p><sevako@myumanitoba.ca> </p>|[Om Sevak](https://github.com/Om-Sevak)|Infrastructure Specialist. Managed repos and web-based architecture. Handled work for Authentication core feature.|
-|<p>Eyal Zingerman</p><p><zingerme@myumanitoba.ca> </p>|[EyalZingerman](https://github.com/Eyal-Zin)|Full Stack Technician. Worked on developing MERN stack and related tests. Handled work for Events and Posts core feature.|
-|<p>Meshvi Patel</p><p><patelmp2@myumanitoba.ca> </p>|[meshvii](https://github.com/meshvii) |Business manager. Created presentations and documents. Handled work for Club page core feature.|
-|<p>Itay Nudel</p><p><nudeli@myumanitoba.ca> </p>|[nudeli](https://github.com/nudeli)|DevOps Engineer. Worked on GitHub actions and docker workflows. Handled work for setting up databases and DevOps routines.|
+|<p>Simon</p>|[swermie1](https://github.com/swermie1)|Project Lead. Led meetings, planned sprints, and prepared wiki documentation. Handled work for Homepage core feature.|
+|<p>Om</p>|[Om Sevak](https://github.com/Om-Sevak)|Infrastructure Specialist. Managed repos and web-based architecture. Handled work for Authentication core feature.|
+|<p>Eyal</p>[EyalZingerman](https://github.com/Eyal-Zin)|Full Stack Technician. Worked on developing MERN stack and related tests. Handled work for Events and Posts core feature.|
+|<p>Meshvi</p>|[meshvii](https://github.com/meshvii) |Business manager. Created presentations and documents. Handled work for Club page core feature.|
+|<p>Itay</p>|[nudeli](https://github.com/nudeli)|DevOps Engineer. Worked on GitHub actions and docker workflows. Handled work for setting up databases and DevOps routines.|
 
 ## Overview
 ClubHub is a comprehensive online tool that is meant to be the main place where University of Manitoba students can meet people that share the same interests as them. The site is meant to make it easier to find clubs and join them. It also has tools for making and running new clubs.
