@@ -1,4 +1,4 @@
-# ClubHUB - Release 1.0
+# Release Date: April 9th 2024
 
 | Name | GitHub Id | Desc |
 | :- | :- | :- |
@@ -274,4 +274,3 @@ There is an issue here because, NoSQL injections occur when an application retri
 
 ![image](https://github.com/Om-Sevak/ClubHub/assets/92826809/edf5bff3-ce83-421b-9172-0a7a94bea8b4)
 
-# Release Date: April 9th 2024
